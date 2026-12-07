@@ -1,7 +1,7 @@
 {
     "name": "Change my profile picture 42",
     "description": "Extantion that allows user to change their 42 profile picture to an image of their choice",
-    "version": "0.0.4",
+    "version": "0.0.5",
     "manifest_version": 3,
     "browser_specific_settings": 
     {
@@ -23,7 +23,8 @@
         {
         "js": ["script.js"],
         "matches": [
-            "https://code.42.tech/*"
+            "https://code.42.tech/*",
+            "https://intra.42.tech/*"
         ]
         }
     ],
